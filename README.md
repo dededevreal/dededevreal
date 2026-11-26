@@ -12,6 +12,10 @@
   <a href="https://linkedin.com/in/deyvidsantosdevops"><img src="https://img.shields.io/badge/LinkedIn-Deyvid%20Santos-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
+<p align="center">
+  <img src="devreal-squad.gif" alt="Dede, Mia e Sassá em pixel art 16-bit" width="400"/>
+</p>
+
 ---
 
 ## Sobre
