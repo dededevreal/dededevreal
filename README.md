@@ -1,9 +1,9 @@
 <!-- Banner animado -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1437,50:1E3A8A,100:22D3EE&height=200&section=header&text=Dev%20Real&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Programa%C3%A7%C3%A3o%20ensinada%20do%20jeito%20certo&descAlignY=58&descSize=18" alt="Dev Real"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1437,50:1E3A8A,100:22D3EE&height=200&section=header&text=Dev%20Real&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Errando%2C%20testando%2C%20aprendendo&descAlignY=58&descSize=18" alt="Dev Real"/>
 
 <p align="center">
   <a href="https://github.com/dededevreal">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Java+%C2%B7+Spring+Boot+%C2%B7+Angular+%C2%B7+AWS;Fundamentos+primeiro%2C+frameworks+depois;Clean+Code+%C2%B7+SOLID+%C2%B7+Testes;Do+primeiro+if+ao+deploy+na+nuvem" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Errando%2C+testando%2C+aprendendo;Java+%C2%B7+Spring+Boot+%C2%B7+Angular+%C2%B7+AWS;Clean+Code+%C2%B7+SOLID+%C2%B7+Testes;Do+primeiro+if+ao+deploy+na+nuvem" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -39,8 +39,8 @@ public class DevReal {
     String[] stack  = { "Java", "Spring Boot", "Angular",
                         "Kafka", "SQL", "MongoDB", "AWS" };
 
-    String missao   = "Ensinar programação do jeito certo:"
-                    + " entender o porquê antes do como.";
+    String lema     = "Errando, testando, aprendendo.";
+    String missao   = "Compartilhar o que aprendo no caminho.";
 
     String[] time   = { "Mia (guardiã caramelo)",
                         "Sassá (ninja laranja e branco)" };
@@ -53,9 +53,9 @@ public class DevReal {
 
 ## Sobre
 
-Comecei como estagiário back-end, atuei em front-end com Angular, passei por um layoff e voltei ao mercado. Nesse percurso ficou claro que muita gente aprende a programar pulando etapas, e isso cobra um preço mais tarde.
+Comecei como estagiário back-end, atuei em front-end com Angular, passei por um layoff e voltei ao mercado. No caminho, aprendi na prática que pular etapas cobra um preço mais tarde.
 
-O **Dev Real** é um projeto de ensino para quem quer construir uma base sólida: entender o porquê antes do como, escrever código que outra pessoa consegue manter e chegar ao mercado preparado.
+O **Dev Real** é onde compartilho essa jornada: o que estou estudando, os erros que cometo, os testes que salvam o dia e o que aprendo com cada um deles. Errando, testando, aprendendo.
 
 <!-- Grid: método -->
 <table>
