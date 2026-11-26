@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/deyvidsantosdevops"><img src="https://img.shields.io/badge/LinkedIn-Deyvid%20Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/deyvidsantosdevops"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/AWS-2x%20Certificado-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS 2x"/>
   <img src="https://img.shields.io/badge/Angular-Certificado-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
   <img src="https://komarev.com/ghpvc/?username=dededevreal&color=22d3ee&style=for-the-badge&label=VISITAS" alt="Visitas"/>
