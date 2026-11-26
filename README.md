@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="avatar.jpg" alt="Dev Real" width="200"/>
+  <img src="https://github.com/user-attachments/assets/1b965c09-ea75-4e6b-b399-96edbeabcacd" alt="Dev Real" width="200"/>
 </p>
 
 <h1 align="center">Dev Real</h1>
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="devreal-squad.gif" alt="Dede, Mia e Sassá em pixel art 16-bit" width="400"/>
+  <img src="https://github.com/user-attachments/assets/f2cbc267-b2eb-4b64-9580-4b2c2429350f" alt="Dede, Mia e Sassá em pixel art 16-bit" width="400"/>
 </p>
 
 ---
